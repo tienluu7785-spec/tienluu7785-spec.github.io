@@ -1,0 +1,5 @@
+# app-ads.txt for Luu Trong Tien mobile games
+# Placeholder: Google AdMob is not set up yet.
+# Once AdMob is set up, paste the publisher line shown in AdMob
+# (Apps > app-ads.txt) below this comment, in the form:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
